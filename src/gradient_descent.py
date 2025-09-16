@@ -32,7 +32,7 @@ def gradient_descent(x, y, lr=0.01, epochs=3000):
     print(f"\nFinal model: price = {m_original:.4f} * area + {b_original:.4f}")
     return m_original, b_original
 
-df = pd.read_csv(r'../data/housing_data.csv')
+df = pd.read_csv(r'data/housing_data.csv')
 area = df["area_sqr_ft"].to_numpy()
 price = df["price_lakhs"].to_numpy()
 
