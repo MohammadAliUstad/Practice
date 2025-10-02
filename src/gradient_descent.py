@@ -4,7 +4,12 @@ import pandas as pd
 def gradient_descent(x, y, lr=0.01, epochs=3000):
     m, b = 0.0, 0.0
 
-   
+    # Scaling x and y
+    x_min, x_max = x.min(), x.max()
+    y_min, y_max = y.min(), y.max()
+
+    x_scaled = (x - x_min) / (x_max - x_min)
+    y_scaled = (y - y_min) / (y_max - y_min)
 
     for epoch in range(epochs):
         y_pred = m * x_scaled + b
